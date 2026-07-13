@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VentaFacil Online. Plataforma digital para comprar y vender productos de pequenos negocios y emprendedores de forma facil, segura y moderna.">
+    <title>VentaFacil Online</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+    <header class="header">
+        <div class="brand">
+            <div class="brand-mark" aria-hidden="true">VF</div>
+            <h2>VentaFacil Online</h2>
+        </div>
+
+        <nav class="nav" id="primary-nav" aria-label="Navegacion principal">
+            <a href="#catalogo" class="nav-link" data-nav>Catalogo</a>
+            <a href="#vendedores" class="nav-link" data-nav>Vendedores</a>
+            <a href="#organiza" class="nav-link" data-nav>Organiza tus ventas</a>
+            <a href="#registro" class="nav-link" data-nav>Contacto</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="btn-outline btn-login">Iniciar sesion</button>
+            <button class="btn-primary">Registrarse</button>
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Abrir menu de navegacion"
+                aria-expanded="false"
+                aria-controls="primary-nav"
+            >
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <h1 id="hero-title">Vende y compra en linea de forma facil y segura</h1>
+                <p>
+                    Catalogo digital, pagos online y seguimiento de pedidos para pequenos negocios,
+                    emprendedores y compradores, todo en un solo lugar.
+                </p>
+                <div class="hero-btns">
+                    <button class="btn-primary">Ver catalogo</button>
+                    <button class="btn-outline btn-hero-outline">Quiero vender</button>
+                </div>
+            </div>
+
+            <div class="hero-visual" role="img" aria-label="Vista previa de productos destacados en la plataforma">
+                <div class="hero-visual-header">
+                    <span>Productos destacados</span>
+                    <span class="hero-tag">Nuevo</span>
+                </div>
+
+                <div class="hero-visual-row">
+                    <div class="hero-thumb" aria-hidden="true">MOD</div>
+                    <div class="hero-visual-info">
+                        <h4>Ropa de temporada</h4>
+                        <p>Publicado por un emprendedor local</p>
+                    </div>
+                </div>
+                <div class="hero-visual-row">
+                    <div class="hero-thumb" aria-hidden="true">HOG</div>
+                    <div class="hero-visual-info">
+                        <h4>Accesorios para el hogar</h4>
+                        <p>Pago online disponible</p>
+                    </div>
+                </div>
+                <div class="hero-visual-row">
+                    <div class="hero-thumb" aria-hidden="true">ACC</div>
+                    <div class="hero-visual-info">
+                        <h4>Accesorios personales</h4>
+                        <p>Entrega con seguimiento de pedido</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="trust-bar" aria-label="Beneficios de usar VentaFacil Online">
+            <div class="trust-item">
+                <div class="trust-icon" aria-hidden="true">SEG</div>
+                <div>
+                    <h4>Compra segura</h4>
+                    <p>Informacion clara antes de comprar</p>
+                </div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon" aria-hidden="true">PAG</div>
+                <div>
+                    <h4>Pagos online</h4>
+                    <p>Metodos de pago claros y directos</p>
+                </div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon" aria-hidden="true">PED</div>
+                <div>
+                    <h4>Seguimiento de pedidos</h4>
+                    <p>Sabe en que estado esta tu compra</p>
+                </div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon" aria-hidden="true">ATN</div>
+                <div>
+                    <h4>Atencion al cliente</h4>
+                    <p>Soporte disponible para tus dudas</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section categories" id="catalogo" aria-labelledby="cat-title">
+            <div class="section-title">
+                <span class="eyebrow">Explora</span>
+                <h2 id="cat-title">Categorias destacadas</h2>
+                <p>Productos publicados por pequenos negocios y emprendedores</p>
+            </div>
+
+            <div class="categories-grid">
+                <article class="category-card">
+                    <div class="category-icon" aria-hidden="true">MOD</div>
+                    <h3>Moda</h3>
+                </article>
+                <article class="category-card">
+                    <div class="category-icon" aria-hidden="true">HOG</div>
+                    <h3>Hogar</h3>
+                </article>
+                <article class="category-card">
+                    <div class="category-icon" aria-hidden="true">ACC</div>
+                    <h3>Accesorios</h3>
+                </article>
+                <article class="category-card">
+                    <div class="category-icon" aria-hidden="true">BEL</div>
+                    <h3>Belleza</h3>
+                </article>
+            </div>
+        </section>
+
+        <section class="section vendors" id="vendedores" aria-labelledby="vendors-title">
+            <div class="vendors-inner">
+                <div class="vendors-copy">
+                    <span class="eyebrow">Para emprendedores</span>
+                    <h2 id="vendors-title">Vende sin necesidad de tienda propia</h2>
+                    <p>
+                        Publica tus productos en la plataforma y llega a mas clientes
+                        sin invertir en desarrollo propio.
+                    </p>
+                    <ul class="benefit-list">
+                        <li>Publica tus productos sin crear una tienda propia</li>
+                        <li>Registro simple y rapido</li>
+                        <li>Llega a mas clientes desde el primer dia</li>
+                    </ul>
+                    <button class="btn-primary">Quiero vender</button>
+                </div>
+
+                <div class="vendors-card">
+                    <h3>Resultados promedio de nuestros vendedores</h3>
+                    <div class="stat-row">
+                        <span>Alcance mensual</span>
+                        <span>Mas de 80000 usuarios</span>
+                    </div>
+                    <div class="stat-row">
+                        <span>Tiempo de publicacion</span>
+                        <span>Menos de 10 minutos</span>
+                    </div>
+                    <div class="stat-row">
+                        <span>Soporte al vendedor</span>
+                        <span>Todos los dias</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section steps" id="organiza" aria-labelledby="steps-title">
+            <div class="section-title">
+                <span class="eyebrow">Para vendedores por redes sociales</span>
+                <h2 id="steps-title">Organiza tus ventas</h2>
+                <p>Deja de depender de cuadernos y chats dispersos</p>
+            </div>
+
+            <div class="steps-grid">
+                <article class="step-card">
+                    <div class="step-icon" aria-hidden="true">01</div>
+                    <h3>Catalogo ordenado</h3>
+                    <p>Muestra tus productos de forma clara para tus clientes</p>
+                </article>
+                <article class="step-card">
+                    <div class="step-icon" aria-hidden="true">02</div>
+                    <h3>Control de pedidos</h3>
+                    <p>Lleva el seguimiento de cada pedido sin perder informacion</p>
+                </article>
+                <article class="step-card">
+                    <div class="step-icon" aria-hidden="true">03</div>
+                    <h3>Pagos organizados</h3>
+                    <p>Recibe tus pagos de forma centralizada y segura</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section form-section" id="registro" aria-labelledby="form-title">
+            <div class="form-inner">
+                <div class="form-copy">
+                    <h2 id="form-title">Empieza hoy mismo</h2>
+                    <p>
+                        Registrate como comprador, emprendedor, pequena tienda o vendedor
+                        por redes sociales y un asesor se pondra en contacto contigo.
+                    </p>
+                </div>
+
+                <form class="form-card" id="registroForm" aria-label="Formulario de registro y contacto" novalidate>
+                    <p class="required-note">Los campos marcados con * son obligatorios</p>
+
+                    <div class="form-group" id="group-nombre">
+                        <label for="nombre">Nombre completo *</label>
+                        <input type="text" id="nombre" name="nombre" required aria-required="true" aria-describedby="error-nombre">
+                        <span class="error-message" id="error-nombre" role="alert"></span>
+                    </div>
+
+                    <div class="form-group" id="group-correo">
+                        <label for="correo">Correo electronico *</label>
+                        <input type="email" id="correo" name="correo" required aria-required="true" aria-describedby="error-correo">
+                        <span class="error-message" id="error-correo" role="alert"></span>
+                    </div>
+
+                    <div class="form-group" id="group-tipo">
+                        <label for="tipo-usuario">Tipo de usuario *</label>
+                        <select id="tipo-usuario" name="tipo-usuario" required aria-required="true" aria-describedby="error-tipo">
+                            <option value="">Selecciona una opcion</option>
+                            <option value="comprador">Cliente comprador</option>
+                            <option value="emprendedor">Emprendedor</option>
+                            <option value="tienda">Pequena tienda</option>
+                            <option value="redes">Vendedor por redes sociales</option>
+                        </select>
+                        <span class="error-message" id="error-tipo" role="alert"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" placeholder="Cuentanos que necesitas"></textarea>
+                    </div>
+
+                    <div class="checkbox-group" id="group-terminos">
+                        <input type="checkbox" id="terminos" name="terminos" required aria-required="true" aria-describedby="error-terminos">
+                        <label for="terminos">Acepto los terminos y condiciones y la politica de privacidad *</label>
+                    </div>
+                    <span class="error-message" id="error-terminos" role="alert"></span>
+
+                    <button type="submit" class="btn-submit">Enviar solicitud</button>
+
+                    <div class="form-success" id="formSuccess" role="status" hidden>
+                        Tu solicitud fue enviada correctamente. Nos pondremos en contacto contigo pronto.
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section class="payments" aria-label="Metodos de pago aceptados">
+            <p class="label">Metodos de pago aceptados</p>
+            <div class="payments-row">
+                <span class="payment-badge">Visa</span>
+                <span class="payment-badge">Mastercard</span>
+                <span class="payment-badge">Yape</span>
+                <span class="payment-badge">Plin</span>
+                <span class="payment-badge">PayPal</span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>VentaFacil Online</h4>
+                <p>Plataforma digital que conecta a pequenos negocios, emprendedores
+                    y compradores en un solo lugar, de forma facil y segura.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Enlaces</h4>
+                <a href="#catalogo">Catalogo</a>
+                <a href="#vendedores">Vender en VentaFacil</a>
+                <a href="#organiza">Organiza tus ventas</a>
+                <a href="#registro">Contacto</a>
+            </div>
+            <div class="footer-col">
+                <h4>Ayuda</h4>
+                <a href="#">Preguntas frecuentes</a>
+                <a href="#">Politicas de devolucion</a>
+                <a href="#">Metodos de pago</a>
+                <a href="#">Tiempos de entrega</a>
+            </div>
+            <div class="footer-col">
+                <h4>Sigue</h4>
+                <div class="social-links">
+                    <a href="#" class="social-icon" aria-label="Facebook de VentaFacil Online">FB</a>
+                    <a href="#" class="social-icon" aria-label="Instagram de VentaFacil Online">IG</a>
+                    <a href="#" class="social-icon" aria-label="TikTok de VentaFacil Online">TT</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright 2026 VentaFacil Online. Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
